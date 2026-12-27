@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Version>1.1.0</Version>
+    <AssemblyName>VanillaCore.$(MSBuildProjectName)</AssemblyName>
+    <U3DS Condition="'$(U3DS)'==''">C:\Program Files (x86)\Steam\steamapps\common\U3DS</U3DS>
+    <Managed>$(U3DS)\Unturned_Data\Managed</Managed>
+    <NuGetAudit>false</NuGetAudit>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(MSBuildProjectName)'!='Tests'">
+    <Reference Include="Assembly-CSharp" HintPath="$(Managed)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(Managed)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(Managed)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="com.rlabrecque.steamworks.net" HintPath="$(Managed)\com.rlabrecque.steamworks.net.dll" Private="false" />
+    <Reference Include="SDG.NetTransport" HintPath="$(Managed)\SDG.NetTransport.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(Managed)\Newtonsoft.Json.dll" Private="false" />
+    <ProjectReference Include="../Core/Core.csproj" Condition="'$(MSBuildProjectName)'!='Core'" Private="false" />
+  </ItemGroup>
+</Project>

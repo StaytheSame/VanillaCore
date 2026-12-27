@@ -1,0 +1,26 @@
+{
+  "Name": "VanillaCore",
+  "Version": "1.1.0.0",
+  "Assemblies": [
+    {
+      "Path": "/VanillaCore.Core.dll",
+      "Role": "Server"
+    },
+    {
+      "Path": "/VanillaCore.Bans.dll",
+      "Role": "Server"
+    },
+    {
+      "Path": "/VanillaCore.Demolition.dll",
+      "Role": "Server"
+    },
+    {
+      "Path": "/VanillaCore.Decay.dll",
+      "Role": "Server"
+    },
+    {
+      "Path": "/VanillaCore.Guard.dll",
+      "Role": "Server"
+    }
+  ]
+}
